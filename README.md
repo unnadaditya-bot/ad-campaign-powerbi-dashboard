@@ -107,7 +107,15 @@ Conversion Rate = DIVIDE([Total Conversions], [Total Clicks])
 * Business Analysis
 * KPI Reporting
 * Data Storytelling
- 
+
+---
+
+## Dashboard Screenshots
+
+Page 1 (https://github.com/unnadaditya-bot/ad-campaign-powerbi-dashboard/blob/main/Ad%20Analytics%20dashboard.png)
+Page 2 (https://github.com/unnadaditya-bot/ad-campaign-powerbi-dashboard/blob/main/Channel%26Audience%20analysis.png)
+
+
 ---
 
 ## Future Improvements
@@ -122,7 +130,6 @@ Conversion Rate = DIVIDE([Total Conversions], [Total Clicks])
 ## Author
 
 Aditya Unnad
-BBA |  Data Analyst
+BBA | Aspiring Data Analyst
 
 LinkedIn: https://www.linkedin.com/in/aditya-h-unnad
-
