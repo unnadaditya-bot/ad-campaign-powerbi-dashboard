@@ -58,4 +58,5 @@ Key Insights
    Author
 Aditya Unnad  
 BBA | Data Analyst   
-🔗 [LinkedIn]()
+🔗 LinkedIn:-
+https://www.linkedin.com/in/aditya-h-unnad
